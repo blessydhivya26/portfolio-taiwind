@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Dhivya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-sky-50 via-white to-indigo-50 text-slate-900 antialiased">
+  <!-- Header / Navbar -->
+  <header class="sticky top-0 z-40 bg-white/70 backdrop-blur-md border-b">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#" class="text-xl font-bold">Dhivya</a>
+
+        <!-- Desktop links -->
+        <nav class="hidden md:flex items-center gap-6">
+          <a href="#about" class="px-2 py-1 rounded hover:text-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-300">About</a>
+          <a href="#projects" class="px-2 py-1 rounded hover:text-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-300">Projects</a>
+          <a href="#contact" class="px-2 py-1 rounded hover:text-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-300">Contact</a>
+        </nav>
+
+        <!-- Mobile hamburger -->
+        <button id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-300">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="md:hidden hidden px-2 pb-4">
+        <a href="#about" class="block py-2 rounded hover:bg-indigo-50 px-2">About</a>
+        <a href="#projects" class="block py-2 rounded hover:bg-indigo-50 px-2">Projects</a>
+        <a href="#contact" class="block py-2 rounded hover:bg-indigo-50 px-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Hero -->
+    <section id="hero" class="grid md:grid-cols-2 gap-8 items-center py-12">
+      <div>
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Hi — I'm Dhivya</h1>
+        <p class="mt-4 text-lg text-slate-600 max-w-xl">I build responsive user interfaces and delightful web experiences using modern HTML, CSS, and JavaScript.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="#projects" class="inline-block px-5 py-3 bg-indigo-600 text-white rounded-lg hover:scale-105 transition transform focus:outline-none focus:ring-2 focus:ring-indigo-300">See projects</a>
+          <a href="#contact" class="inline-block px-5 py-3 border border-indigo-600 rounded-lg hover:bg-indigo-50 focus:outline-none focus:ring-2 focus:ring-indigo-300">Contact</a>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <div class="w-64 h-64 bg-gradient-to-tr from-indigo-200 to-indigo-400 rounded-2xl shadow-lg"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-12 bg-white rounded-xl p-6 shadow-sm">
+      <h2 class="text-2xl font-semibold">About</h2>
+      <p class="mt-3 text-slate-600">I’m a frontend developer who loves building clean, responsive UIs. I focus on accessibility, performance, and delightful micro-interactions.</p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-12">
+      <h2 class="text-2xl font-semibold mb-6">Projects</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card -->
+        <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition">
+          <img src="https://source.unsplash.com/800x600/?code" alt="Project screenshot" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Project One</h3>
+            <p class="mt-2 text-sm text-slate-600">A short description of this project and the tech used.</p>
+            <div class="mt-4">
+              <a href="#" class="text-indigo-600 hover:underline focus:outline-none focus:ring-2 focus:ring-indigo-300">View project →</a>
+            </div>
+          </div>
+        </article>
+        <!-- Duplicate this card for more projects -->
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-12 bg-gradient-to-r from-indigo-50 to-white rounded-lg p-6">
+      <h2 class="text-2xl font-semibold mb-4">Contact</h2>
+      <form class="grid gap-4 sm:grid-cols-2" action="#" method="POST">
+        <input name="name" placeholder="Your name" required class="p-3 rounded-md border focus:outline-none focus:ring-2 focus:ring-indigo-300" />
+        <input name="email" type="email" placeholder="Email" required class="p-3 rounded-md border focus:outline-none focus:ring-2 focus:ring-indigo-300" />
+        <textarea name="message" placeholder="Your message" class="sm:col-span-2 p-3 rounded-md border h-32 focus:outline-none focus:ring-2 focus:ring-indigo-300"></textarea>
+        <button type="submit" class="sm:col-span-2 self-end px-6 py-3 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-200 transition">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="py-6 text-center text-sm text-slate-600">
+    &copy; <span id="year"></span> Dhivya — Built with Tailwind CSS
+  </footer>
+
+  <script>
+    // set footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile nav toggle
+    const btn = document.getElementById('nav-toggle');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      menu.classList.toggle('hidden');
+    });
+    // optional: hide menu on link click
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+  </script>
+</body>
+</html>
